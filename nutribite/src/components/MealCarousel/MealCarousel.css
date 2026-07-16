@@ -1,0 +1,88 @@
+.carousel-section {
+  padding: 40px 60px;
+  background-color: #fdfdfb;
+  text-align: center;
+}
+
+.carousel-title {
+  font-size: 28px;
+  color: #2c4d34;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* ✅ FIXED: Add max-width + center */
+.carousel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  justify-items: center;
+}
+
+.meal-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.meal-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.meal-card h4 {
+  font-size: 18px;
+  margin: 12px 0 6px;
+  color: #2c4d34;
+}
+
+.meal-card .portion {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.meal-card .price {
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.error-text {
+  color: #c62828;
+  font-weight: bold;
+  margin-top: 16px;
+}
+.add-to-cart-btn {
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  background-color: #00B96F;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #009456;
+}

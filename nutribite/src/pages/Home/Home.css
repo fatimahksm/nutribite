@@ -1,0 +1,95 @@
+.onboarding {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfdfb;
+    color: white;
+    overflow-x: hidden;
+  }
+  
+  /* ✅ HERO SECTION ONLY */
+  .hero-section {
+    position: relative;
+    height: 100vh;
+    background-image: url('../../assets/onboarding.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+  /* Navbar inside hero */
+  .navbar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #bdf56b;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 24px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #bdf56b;
+  }
+  
+  /* ✅ Hero Text */
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 100px);
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .subtitle {
+    font-size: 20px;
+    max-width: 600px;
+    margin-bottom: 40px;
+  }
+  
+  .onboarding-btn {
+    background-color: #ffffff;
+    color: #4caf50;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+  }
+  
+  .onboarding-btn:hover {
+    background-color: #e6f7e9;
+    color: #4caf50;
+  }
+  

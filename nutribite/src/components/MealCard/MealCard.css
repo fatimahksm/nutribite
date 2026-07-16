@@ -1,0 +1,89 @@
+.meal-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .meal-card:hover {
+    transform: translateY(-6px);
+  }
+  
+  .meal-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #eee;
+  }
+  
+  .meal-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .meal-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2e7d32;
+    margin-bottom: 10px;
+  }
+  
+  .meal-desc {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    flex: 1;
+  }
+  
+  .meal-tags {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #4caf50;
+    margin: 12px 0 8px;
+  }
+  
+  .meal-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1b5e20;
+    text-align: right;
+  }
+  .book-btn {
+    margin-top: 12px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  .feedback-text {
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .feedback-text.success {
+    color: #2e7d32; /* Green */
+  }
+  
+  .feedback-text.error {
+    color: #d32f2f; /* Red */
+  }
+  
+
+  
+  
+  .book-btn:hover {
+    background-color: #388e3c;
+  }
+  

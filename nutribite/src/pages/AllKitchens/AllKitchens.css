@@ -1,0 +1,19 @@
+.explore-page {
+    background-color: #fdfdfb;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+  }
+  .all-kitchens-section {
+    padding: 60px 40px;
+    background-color: #fdfdfb;
+    text-align: center;
+  }
+  
+  .kitchens-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c4d34;
+    margin-bottom: 20px;
+  }
+  
+  

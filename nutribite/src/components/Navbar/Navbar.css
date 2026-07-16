@@ -1,0 +1,175 @@
+/* Navbar Container */
+.navbar {
+  background-color: #ffffff;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+  font-family: "Poppins", sans-serif;
+}
+.cart-icon {
+  position: relative;
+  font-size: 24px;
+  color: white;
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -9px;
+  right: -12px;
+  background-color: #e53935;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 70%;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Logo */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4caf50;
+  cursor: pointer;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4caf50;
+}
+
+/* Cart Icon */
+.navbar-cart-icon {
+  position: relative;
+  cursor: pointer;
+  color: #333;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.navbar-cart-icon:hover {
+  color: #4caf50;
+}
+
+.cart-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: #d32f2f;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+/* Transparent Navbar for Hero Section */
+.navbar.navbar-transparent {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.navbar.navbar-transparent .logo,
+.navbar.navbar-transparent .nav-links a,
+.navbar.navbar-transparent .navbar-cart-icon {
+  color: white;
+}
+
+.navbar.navbar-transparent .nav-links a:hover {
+  color: #bdf56b;
+}
+
+.dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-toggle {
+  background: none;
+  border: none;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  color: #333;
+}
+
+.dropdown-toggle:hover {
+  color: #4caf50;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 34px;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 20;
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  text-decoration: none;
+}
+/* Fix dropdown text inside transparent navbar */
+.navbar .dropdown-menu a,
+.navbar .dropdown-menu button {
+  color: #333 !important; /* Force readable color */
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+  color: #4caf50; /* Nutri green */
+  background-color: #f1f1f1; /* light background on hover */
+  border-radius: 6px;
+}
+
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+  color: #4caf50;
+}
+
+
+
